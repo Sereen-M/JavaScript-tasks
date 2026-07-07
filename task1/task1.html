@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Java Script</h1>
+    <script>
+        alert("The first task")
+        let operation=prompt("Enter an Operation");
+        let num1=Number(prompt("Enter First Number"));
+        let num2=Number(prompt("Enter Second Number"));
+        let Result;
+        switch(operation){
+            case"+":
+            Result=num1+num2;
+            break;
+            case"-":
+            Result=num1-num2;
+            break;
+            case"*":
+            Result=num1*num2;
+            break;
+            case"/": 
+            Result=num1/num2;
+            break;
+        }
+        document.write(" The first number is: "+num1+" with operation "+ operation +" the second number is: "+num2+"then the result is "+ Result);
+    </script>
+    <br><br>
+    <script>
+        alert("The second task")
+        let mark=Number(prompt("Enter your mark"));
+        let grade;
+        switch(true){
+         case(100>=mark && mark>=90):
+          grade="A+";
+         document.write("Your Mark is"+mark+" Your Grade "+grade);
+         break;
+         case(89>=mark && mark>=80):
+         grade="A"
+         document.write("Your Mark is"+mark+" Your Grade "+grade);
+         break;
+         case(79>=mark && mark>=70):
+         grade="B"
+         document.write("Your Mark is"+mark+" Your Grade "+grade);
+         break;
+         case(69>=mark && mark>=60):
+         grade="C"
+         document.write("Your Mark is"+mark+" Your Grade "+grade);
+         break;
+         case(59>=mark && mark>=50):
+         grade="D"
+         document.write("Your Mark is"+mark+" Your Grade "+grade);
+         break;
+          case(49>=mark ):
+         grade="FAIL"
+         document.write("Your Mark is "+mark+" Your Grade "+grade);
+         break;
+        }
+    </script>
+    <br><br>
+    <script>
+        alert("The third task")
+        const pi=3.14;
+        let radius=Number(prompt("The Radius of area ?"));
+        let area=pi*radius*radius;
+        document.write("the circle area ="+area);
+    </script>
+    <br><br>
+    <script>
+        let x=Number(prompt("Enter x:"));
+        let y =Number(prompt("Enter y:"));
+        if(x>y){
+            document.write("Hello Word");
+        }
+        else{
+            document.write("Good Bye");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function tellFortune(children,partener,location,job){
+        document.write(`You will be a ${job} in ${location} , and marrid to ${partener} with ${children} kids `);
+        }
+        tellFortune(2,`somebody`,`amman`,`business manager`);
+    </script>
+    <br><br>
+    <script>
+        alert("Your dog age");
+        let Dogage=Number(prompt("Enter your Dog age :"));
+        function calculateDogAge(Dogage){
+        let theage=Dogage*7;
+        return theage;
+    }
+        document.write(`your dog age is ${calculateDogAge(Dogage)}`);
+    </script>
+    <br><br>
+    <script>
+        function calculateSupply(age,amountperday){
+         const maxage=100;
+         let years=maxage-age;
+         let totalamount=years*amountperday*365;
+        document.write(`You will need ${totalamount} to last you until the ripe old age of ${maxage}`);
+         }
+         calculateSupply(30,3);
+    </script>
+    <br><br>
+    <script>
+        function greet(){
+         let username=prompt("Enter your name");
+         return username;
+        }
+        document.write(`Hello ${greet()} !`);
+    </script>
+    <br><br>
+    <script>
+ /*
+1. ReferenceError: x is not defined
+   sol > function double(cat) { return 2 * cat; }
+
+2. البارامتر لازم يكون اسم متغير وليس قيمة ثابتة
+   sol > function double(num) { return 2 * num; }
+
+3. البارامتر لا يجوز أن يكون نصاً وعلامات '' تجعله نصاً
+   sol > function double(x) { return 2 * x; }
+
+الدوال المطلوبة تحويلها إلى تعليق (All commented out):
+
+function double1(x) {
+  return 2 * x;
+}
+
+function double2(x) {
+  return 2 * x;
+}
+
+function double3(x) {
+  return 2 * x;
+}
+*/</script>
+     <script>
+        alert("cube")
+        function cube(c){
+        return c*c*c;
+        }
+        document.write(cube(3));
+     </script>
+     <br><br>
+     <script>
+        alert("multiply")
+        function multiply(num1,num2){
+            return num1*num2;
+        }
+        document.write(multiply(2,4));
+     </script>
+     <br><br>
+     <script>
+        alert("canIGetADrivingLicense function");
+        function canIGetADrivingLicense(age){
+            if(age>=20){
+                return "yes you can";
+            }
+            else{
+                let year=20-age;
+                return "please come back after " + year + " years to get one";
+            }
+        }
+        document.write(canIGetADrivingLicense(13)+"<br>");
+        document.write(canIGetADrivingLicense(22));
+     </script>
+     <br><br>
+     <script>
+        alert("sameLength function")
+        function sameLength(s1,s2){
+            if(s1.length === s2.length){
+                return true;
+            }
+            else{
+                return false;
+            }
+        }
+        document.write(sameLength("hi","bye"));
+     </script>
+     <br><br>
+     <script>
+        alert("largerNubmer function")
+        function largerNubmer(num1,num2){
+            if(num1>num2){
+                return num1;
+            }
+            else{
+                return num2;
+            }
+        }
+        document.write(largerNubmer(3,9));
+     </script>
+     <br><br>
+     <script>
+        alert("smallerNubmer function")
+        function smallerNubmer(n1,n2,n3){
+            if(n1>n2){
+                if(n3>n2){
+                    return n2;
+                }
+            }
+            if(n2>n1){
+                if(n3>n1){
+                    return n1;
+                }
+            }
+            if(n1>n3){
+                if(n2>n3){
+                    return n3;
+                }
+            }
+        }
+         document.write(smallerNubmer(21,54,11));
+     </script>
+     <br><br>
+     <script>
+        alert("shorterString function");
+        function shorterString(s1,s2,s3,s4,s5){
+            let shortest =s1;
+            if(s2.length<shortest.length){
+            shortest=s2;
+            }
+            if(s3.length<shortest.length){
+            shortest=s3;
+            }
+            if(s4.length<shortest.length){
+            shortest=s4;
+            }
+            if(s5.length<shortest.length){
+            shortest=s5;
+            }
+            return shortest;
+        }
+            document.write(shorterString("air", "school", "car", "by", "github") + "<br>");
+     </script>
+     <br><br>
+     <script>
+        alert("longerString function");
+        function longerString(s1,s2,s3,s4){
+            let longest=s1;
+            if(s2.length>longest.length){
+                longest=s2;
+            }
+             if(s3.length>longest.length){
+                longest=s3;
+            }
+             if(s4.length>longest.length){
+                longest=s4;
+            }
+           return longest;
+        }
+            document.write(longerString("air", "school", "car", "github")); 
+     </script>
+     <br><br>
+     <script>
+        alert("Even");
+        function Even(num){
+            if(num%2===0){
+                return "Even";
+            }
+            else{
+                return"Odd";
+            }
+        }
+        document.write(Even(9)+"<br>");
+        document.write(Even(6));
+     </script>
+     <br><br>
+     <script>
+        alert("Odd");
+        function Odd(num){
+            if(num%2===0){
+                return "Even";
+            }
+            else{
+                return"Odd";
+            }
+        }
+        document.write(Odd(9)+"<br>");
+        document.write(Odd(6));
+     </script>
+     <br><br>
+     <script>
+        alert("Postiive")
+        function Positive(num){
+            if(num<0){
+                return num*-1;
+            }
+            else{
+                return num;
+            }
+        }
+        document.write(Positive(-5));
+     </script>
+     <br><br>
+     <script>
+        alert("Full Name");
+       function fullName(firstName,secondName){
+       yourName=firstName+" "+secondName;
+       }
+       fullName(`Sereen`,`katout`);
+      document.write(`Your Name : ${yourName}`);
+     </script>
+     <br><br>
+     <script>
+        alert("average function");
+    function average(n1, n2, n3, n4, n5) {
+        return (n1 + n2 + n3 + n4 + n5) / 5;
+    }
+    document.write(average(1, 2, 3, 4, 5) + "<br>"); 
+    document.write(average(5, 7, 9, 3, 5));         
+    </script>
+    <br><br>
+    <script>
+    alert("randomNumber function");
+    function randomNumber() {
+        return Math.random(); 
+    }
+    document.write(randomNumber() + "<br>"); 
+    document.write(randomNumber());          
+</script>
+<br><br>
+<script>
+    alert("randomBetweenNumbers function");
+    function randomBetweenNumbers(min, max) {
+        return Math.random() * (max - min) + min;
+    }
+    document.write(randomBetweenNumbers(1, 8) + "<br>");   
+    document.write(randomBetweenNumbers(3, 100));     
+</script>
+<br><br>
+<script>
+    alert("scoreInUniversty function");
+    function scoreInUniversty(score) {
+        if (score >= 95 && score <= 100) {
+            return "A";
+        } 
+        else if (score >= 85 && score <= 94) {
+            return "B";
+        } 
+        else if (score >= 70 && score <= 84) {
+            return "C";
+        } 
+        else if (score >= 50 && score <= 69) {
+            return "D";
+        } 
+        else if (score >= 0 && score <= 49) {
+            return "F";
+        } 
+        else {
+            return "Invalid Score"; 
+        }}
+    document.write(scoreInUniversty(96) + "<br>"); 
+    document.write(scoreInUniversty(3) + "<br>"); 
+    document.write(scoreInUniversty(71));          
+ </script>
+ <br><br>
+ <script>
+    alert("counter function");
+    let count = 0; 
+    function counter() {
+        count = count + 1; 
+        return count;
+    }
+    document.write(counter() + "<br>"); 
+    document.write(counter() + "<br>"); 
+    document.write(counter()); 
+</script>
+<br><br>
+<script>
+    alert("Counter with Reset Function");
+    let count1 = 0; 
+    function counter() {
+        count++; 
+        return count;
+    }
+    function resetCounter() {
+        let previousCount = count; 
+                count = 0; 
+                return previousCount + " and the counter reset now";
+    }
+    document.write(counter() + "<br>");    
+    document.write(counter() + "<br>");      
+    document.write(counter() + "<br>");     
+    document.write(resetCounter() + "<br>"); 
+    document.write(counter() + "<br>");     
+    document.write(counter() + "<br>");    
+    document.write(resetCounter() + "<br>");
+     document.write(counter() + "<br>");  
+    </script>
+
+
+
+ 
+
+
+
+
+
+
+    
+</body>
+</html>
